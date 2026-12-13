@@ -11,5 +11,6 @@ EN : This is a series in which I solve actual interview questions from companies
 | 01 | [Histogram of Tweets](01-histogram-of-tweets.sql) | Twitter | Easy |
 | 02 | [Data Science Skills](02-data-science-skills.sql) | LinkedIn | Easy |
 | 03 | [Page With No Likes](03-page-with-no-likes.sql) | Facebook | Easy |
+| 04 | [Unfinished Parts](04-unfinished-parts.sql) | Tesla | Easy |
 
 **Tools:** PostgreSQL · [DataLemur](https://datalemur.com/questions)
