@@ -13,7 +13,7 @@ EN : This is a series in which I solve actual interview questions from companies
 | 03 | [Page With No Likes](03-page-with-no-likes.sql) | Facebook | Easy |
 | 04 | [Unfinished Parts](04-unfinished-parts.sql) | Tesla | Easy |
 | 05 | [Laptop vs. Mobile Viewership](05-laptop-vs-mobile-viewership.sql) | New York Times | Easy |
-| 06 | [Average Post Hiatus (Part 1)](06-average-post-hiatus-part-1.sql) | Facebook | Easy |
+| 06 | [Average Post Hiatus (Part 1)](06-average-post-hiatus.sql) | Facebook | Easy |
 | 07 | [Teams Power Users](07-teams-power-users.sql) | Microsoft | Easy |
 
 **Tools:** PostgreSQL · [DataLemur](https://datalemur.com/questions)
