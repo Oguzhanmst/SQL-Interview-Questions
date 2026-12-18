@@ -16,6 +16,6 @@ EN : This is a series in which I solve actual interview questions from companies
 | 06 | [Average Post Hiatus (Part 1)](06-average-post-hiatus.sql) | Facebook | Easy |
 | 07 | [Teams Power Users](07-teams-power-users.sql) | Microsoft | Easy |
 | 08 | [Duplicate Job Listings](08-duplicate-job-listings.sql) | LinkedIn | Easy |
-
+| 09 | [Cities With Completed Trades](09-cities-with-completed-trades.sql) | Robinhood | Easy |
 
 **Tools:** PostgreSQL · [DataLemur](https://datalemur.com/questions)
