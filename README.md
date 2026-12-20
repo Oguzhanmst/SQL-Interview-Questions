@@ -17,5 +17,6 @@ EN : This is a series in which I solve actual interview questions from companies
 | 07 | [Teams Power Users](07-teams-power-users.sql) | Microsoft | Easy |
 | 08 | [Duplicate Job Listings](08-duplicate-job-listings.sql) | LinkedIn | Easy |
 | 09 | [Cities With Completed Trades](09-cities-with-completed-trades.sql) | Robinhood | Easy |
+| 10 | [Average Review Ratings](10-average-review-ratings.sql) | Amazon | Easy |
 
 **Tools:** PostgreSQL · [DataLemur](https://datalemur.com/questions)
