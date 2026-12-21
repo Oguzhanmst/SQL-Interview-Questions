@@ -18,5 +18,6 @@ EN : This is a series in which I solve actual interview questions from companies
 | 08 | [Duplicate Job Listings](08-duplicate-job-listings.sql) | LinkedIn | Easy |
 | 09 | [Cities With Completed Trades](09-cities-with-completed-trades.sql) | Robinhood | Easy |
 | 10 | [Average Review Ratings](10-average-review-ratings.sql) | Amazon | Easy |
+| 11 | [Well Paid Employees](11-well-paid-employees.sql) | FAANG | Easy |
 
 **Tools:** PostgreSQL · [DataLemur](https://datalemur.com/questions)
