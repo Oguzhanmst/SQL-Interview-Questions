@@ -20,5 +20,6 @@ EN : This is a series in which I solve actual interview questions from companies
 | 10 | [Average Review Ratings](10-average-review-ratings.sql) | Amazon | Easy |
 | 11 | [Well Paid Employees](11-well-paid-employees.sql) | FAANG | Easy |
 | 12 | [Final Account Balance](12-final-account-balance.sql) | PayPal | Easy |
+| 13 | [App Click-through Rate (CTR)](13-app-click-through-rate.sql) | Facebook | Easy |
 
 **Tools:** PostgreSQL · [DataLemur](https://datalemur.com/questions)
