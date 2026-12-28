@@ -23,5 +23,6 @@ EN : This is a series in which I solve actual interview questions from companies
 | 13 | [App Click-through Rate (CTR)](13-app-click-through-rate.sql) | Facebook | Easy |
 | 14 | [Second Day Confirmation](14-second-day-confirmation.sql) | TikTok | Easy |
 | 15 | [IBM db2 Product Analytics](15-ibm-db2-product-analytics.sql) | IBM | Easy-Medium |
+| 16 | [Cards Issued Difference](16-cards-issued-difference.sql) | JPMorgan Chase | Easy |
 
 **Tools:** PostgreSQL · [DataLemur](https://datalemur.com/questions)
